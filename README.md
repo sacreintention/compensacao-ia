@@ -2,9 +2,10 @@
 
 | Identificação | Preenchimento |
 |---|---|
-| Nome completo | [Seu nome completo] |
-| Turma | [Sua turma] |
-| Data de entrega | [dd/mm/aaaa] |
+| Nome completo | Pedro Henrique |
+| Turma | 3°A |
+| Data da atividade | 04/12/2026 |
+| Data de entrega | |
 | Usuário GitHub | `sacreintention` |
 | Repositório | [sacreintention/compensacao-ia](https://github.com/sacreintention/compensacao-ia) |
 
